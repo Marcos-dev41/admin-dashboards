@@ -1,0 +1,34 @@
+{
+  "salesData": [
+    {
+      "category": "Electronics",
+      "currentMonth": 12500,
+      "lastMonth": 10200,
+      "twoMonthsAgo": 9800
+    },
+    {
+      "category": "Home & Kitchen",
+      "currentMonth": 8400,
+      "lastMonth": 8900,
+      "twoMonthsAgo": 7200
+    },
+    {
+      "category": "Apparel",
+      "currentMonth": 5200,
+      "lastMonth": 4800,
+      "twoMonthsAgo": 6100
+    },
+    {
+      "category": "Books",
+      "currentMonth": 3100,
+      "lastMonth": 2900,
+      "twoMonthsAgo": 3300
+    },
+    {
+      "category": "Toys",
+      "currentMonth": 7600,
+      "lastMonth": 5400,
+      "twoMonthsAgo": 4200
+    }
+  ]
+}

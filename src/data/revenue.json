@@ -1,0 +1,29 @@
+{
+  "revenueData": [
+    {
+      "label": "Software Subscriptions",
+      "value": 5000,
+      "color": "rgb(15, 82, 186)"
+    },
+    {
+      "label": "Hardware Sales",
+      "value": 28000,
+      "color": "rgb(0, 128, 128)"
+    },
+    {
+      "label": "Consulting Services",
+      "value": 15000,
+      "color": "rgb(95, 158, 160)"
+    },
+    {
+      "label": "Maintenance Contracts",
+      "value": 12000,
+      "color": "rgb(111, 143, 175)"
+    },
+    {
+      "label": "Training & Workshops",
+      "value": 7500,
+      "color": "rgb(70, 130, 180)"
+    }
+  ]
+}
